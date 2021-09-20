@@ -212,6 +212,20 @@ The name Flora is a combination of flock and LoRa.
 # License
 See [License](LICENSE) file.
 
+# How to Cite
+* [ETH Zurich Library Entry](https://eth.swisscovery.slsp.ch/permalink/41SLSP_ETH/lshl64/alma99117766552205503)
+* BibTeX:
+  ```
+  @misc{flora2021,
+    author = {Trüb, Roman and Da Forno, Reto and Wegmann, Markus and Keller, Michael and Biri, Andreas and Gatschet, Tobias and Kuonen, Tobias},
+    publisher = {ETH Zurich},
+    title = {Flora Software},
+    year = {2021},
+    doi={10.5905/ethz-1007-403},
+    url={https://eth.swisscovery.slsp.ch/permalink/41SLSP_ETH/lshl64/alma99117766552205503}
+  }
+  ```
+
 # Contact Information
 Please contact us if you have feedback, proposals, bug reports, etc.
 
