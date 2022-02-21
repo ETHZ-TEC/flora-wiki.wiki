@@ -219,7 +219,7 @@ See [License](LICENSE) file.
   @misc{flora2021,
     author = {Trüb, Roman and Da Forno, Reto and Wegmann, Markus and Keller, Michael and Biri, Andreas and Gatschet, Tobias and Kuonen, Tobias},
     publisher = {ETH Zurich},
-    title = {Flora Software},
+    title = {{Flora Software}},
     year = {2021},
     doi={10.5905/ethz-1007-403},
     url={https://eth.swisscovery.slsp.ch/permalink/41SLSP_ETH/lshl64/alma99117766552205503}
