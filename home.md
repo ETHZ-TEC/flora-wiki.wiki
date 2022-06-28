@@ -10,12 +10,12 @@ The flora software consists of the following components:
 
 
 ### Flora Apps
-| App                                                                | Description                                                                                                 | Status          |
-|--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|-----------------|
-| [Hello World](https://gitlab.ethz.ch/tec/public/flora/hello-world) | Simple hello world/blinky application that uses the flora-lib and is compatible with the baseboard.         | stable          |
-| [eLWB](https://gitlab.ethz.ch/tec/public/flora/elwb)               | [Event-triggered Low-Power Wireless Bus](https://dl.acm.org/doi/abs/10.5555/3108009.3108028) implementation | stable          |
-| [LWB](https://gitlab.ethz.ch/tec/public/flora/lwb)                 | A simplified version of the [Low-Power Wireless Bus](https://dl.acm.org/doi/abs/10.1145/2426656.2426658).   | initial version |
-| [Linktest](https://gitlab.ethz.ch/tec/public/flora/linktest)       | Point-to-point link test for running on FlockLab 2 (measures packet reception ratio, RSSI, and CRC errors). | stable          |
+| App                                                                | Description                                                                                                 |
+|--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| [Hello World](https://gitlab.ethz.ch/tec/public/flora/hello-world) | Simple hello world/blinky application that uses the flora-lib and is compatible with the baseboard.         |
+| [eLWB](https://gitlab.ethz.ch/tec/public/flora/elwb)               | [Event-triggered Low-Power Wireless Bus](https://dl.acm.org/doi/abs/10.5555/3108009.3108028) implementation |
+| [LWB](https://gitlab.ethz.ch/tec/public/flora/lwb)                 | A simplified version of the [Low-Power Wireless Bus](https://dl.acm.org/doi/abs/10.1145/2426656.2426658).   |
+| [Linktest](https://gitlab.ethz.ch/tec/public/flora/linktest)       | Point-to-point link test for running on FlockLab 2 (measures packet reception ratio, RSSI, and CRC errors). |
 
 **NOTE**: The _Status_ information is indicative only and in no way provides any guarantees regarding the state of the software. All software must be considered experimental, since in most cases no exhaustive testing has been performed. 
 
